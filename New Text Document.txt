@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mohamed B</title>
+  <link rel="stylesheet" href="style.css">
+<style>
+.logo{
+display: block;
+height: 100px; 
+width: 100px; 
+position: relative; 
+top: 20px; 
+left: 60px;
+}
+.nav-title{
+    text-align: center;
+    margin-top: -95px;
+}
+.education{
+    text-align: left;
+    margin-top: 42px;
+    margin-left: 157px;
+}
+.right{
+margin-right: 157px;
+}
+.left{
+margin-left: 157px;
+}
+</style>
+</head>
+<body>
+<table>
+<tr>
+<img src="C:\Users\meyy9\OneDrive\Desktop\resume\tce-logo.png" alt="TCE Logo" class="logo">
+</tr>
+
+
+<tr>
+<div class="nav-title">
+<h1>MOHAMED B</h1>
+<strong>
+<span>B.Tech Computeer Science and Business System</span><br>
+<span> Thiagarajar College of Engineering</span>
+<span> onlyyymohamed@gmail.com || 9994663538 </span>
+</strong>
+</div>
+</tr>
+
+
+</table>
+
+<table border="1">
+
+<tr>
+<div class="education">
+<strong>
+<span>Education</span>
+</strong>
+</div>
+</tr>
+</table>
+
+<table border="1">
+
+<tr>
+<div class="education">
+<strong>
+<span>Thiagarajar college Of Engineing</span>
+
+</strong>
+</div>
+<div><span class="right"> Madurai,India </br> 2024-2028 </span></div>
+
+</tr>
+
+
+</table>
+
+</body>
+
+</html>
